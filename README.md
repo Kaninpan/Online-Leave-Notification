@@ -1,4 +1,16 @@
 # 📝 Online-Leave-Notification
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-10.4.28-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-5.2.1-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
+![LINE Notify](https://img.shields.io/badge/LINE%20Notify-00C300?style=for-the-badge&logo=line&logoColor=white)
+![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white)
+![Font Awesome](https://img.shields.io/badge/Font%20Awesome-538DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
+
 การแจ้งลางานผ่านเว็บไซต์ออนไลน์
 
 ตอนออกฝึกสหกิจศึกษา ได้ทำ Project การแจ้งลางานผ่านเว็บไซต์ออนไลน์  
